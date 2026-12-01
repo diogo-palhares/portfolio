@@ -49,16 +49,17 @@ export const profile = {
 export const experiences: Experience[] = [
   {
     company: 'CI&T',
-    role: 'DevOps Engineer',
+    role: 'Mid-level DevOps Engineer',
     period: 'Mar 2025 – Present',
-    location: 'Belo Horizonte, Brazil',
+    location: 'Belo Horizonte, Brazil (hybrid)',
     description:
-      'I design, automate and operate AWS infrastructure: CI/CD, Infrastructure as Code, a Kubernetes-based observability platform and edge security.',
+      'I design, automate and operate AWS infrastructure: CI/CD, Infrastructure as Code, a Kubernetes-based observability platform and edge security. Promoted to mid-level in November 2026.',
     highlights: [
       'Designed and maintained CI/CD pipelines with Azure DevOps Pipelines and Terraform to provision AWS infrastructure, cutting deployment time by ~47% and removing manual steps across multiple environments.',
       'Built and operated an observability platform on AWS EKS (Grafana, Prometheus, Loki, Kafka, Alloy, Fluent Bit), improving incident detection time and monitoring coverage of critical systems.',
       'Led the migration of the observability stack to another AWS region, rebuilding the EKS cluster and reducing downtime during failover scenarios.',
       'Implemented AWS WAF from scratch, with custom rules to mitigate common web threats (OWASP Top 10).',
+      'Added an AI code review step to the deployment pipelines, tied to pull requests, to catch issues before changes are deployed.',
       'Built Docker-based tooling, including Python sidecar containers for automation, log processing and custom metric collection.',
     ],
     stack: [
@@ -105,6 +106,11 @@ export const education: Education[] = [
 
 // Use [] to hide the section
 export const certifications: Certification[] = [
+  {
+    name: 'AWS Certified Cloud Practitioner',
+    issuer: 'Amazon Web Services',
+    year: '2026',
+  },
   {
     name: 'AWS Certified AI Practitioner',
     issuer: 'Amazon Web Services',
