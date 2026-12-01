@@ -13,6 +13,7 @@
     "placeholders": "node scripts/placeholders.mjs"
   },
   "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
     "astro": "^7.3.5"
   }
 }

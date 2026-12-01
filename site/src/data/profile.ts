@@ -51,7 +51,7 @@ export const experiences: Experience[] = [
     company: 'CI&T',
     role: 'Mid-level DevOps Engineer',
     period: 'Mar 2025 – Present',
-    location: 'Belo Horizonte, Brazil (hybrid)',
+    location: 'Belo Horizonte, Brazil (remote)',
     description:
       'I design, automate and operate AWS infrastructure: CI/CD, Infrastructure as Code, a Kubernetes-based observability platform and edge security. Promoted to mid-level in November 2026.',
     highlights: [
@@ -110,6 +110,7 @@ export const certifications: Certification[] = [
     name: 'AWS Certified Cloud Practitioner',
     issuer: 'Amazon Web Services',
     year: '2026',
+    url: 'https://www.credly.com/earner/earned/badge/02081da6-4db2-42f3-8d8b-4888a53a9e6f',
   },
   {
     name: 'AWS Certified AI Practitioner',

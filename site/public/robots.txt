@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://diogopalhares.com/sitemap-index.xml
