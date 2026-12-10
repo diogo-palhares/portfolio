@@ -76,4 +76,4 @@ So for stateless services, **price and performance are not what decides whether 
 - It covers one instance type, one zone and one stateless app. Stateful services add data restoration to the recovery time.
 - The health probe only proves the service answers, not that `/work` completes.
 
-The whole experiment cost about US$41 in AWS, taxes included. The application, Terraform modules, measurement and analysis scripts and the raw data are on [GitHub](https://github.com/diogo-palhares/TCC). The thesis was advised by Prof. Maria Inês Lage de Paula.
+The whole experiment cost about US$41 in AWS, taxes included. The full article, with the methodology, statistics and references, is available as a [PDF](/papers/spot-vs-on-demand-thesis.pdf) (English translation; the official version is in Portuguese). The application, Terraform modules, measurement and analysis scripts and the raw data are on [GitHub](https://github.com/diogo-palhares/TCC). The thesis was advised by Prof. Maria Inês Lage de Paula.
